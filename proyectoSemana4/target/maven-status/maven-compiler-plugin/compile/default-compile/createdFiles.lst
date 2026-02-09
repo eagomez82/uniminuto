@@ -1,0 +1,14 @@
+com\mycompany\proyectosemana4\Compra.class
+com\mycompany\proyectosemana4\Productor.class
+com\mycompany\proyectosemana4\Cache\CacheBranch.class
+com\mycompany\proyectosemana4\DB\ConexionDB.class
+com\mycompany\proyectosemana4\Transaccion.class
+com\mycompany\proyectosemana4\servicio\ProductoSevicio.class
+com\mycompany\proyectosemana4\Venta.class
+com\mycompany\proyectosemana4\Consumidor.class
+com\mycompany\proyectosemana4\Cache\CacheProduct.class
+com\mycompany\proyectosemana4\ProyectoSemana4.class
+com\mycompany\proyectosemana4\ConexionActiveMQ.class
+com\mycompany\proyectosemana4\DB\ProductoDAO.class
+com\mycompany\proyectosemana4\modelo\Producto.class
+com\mycompany\proyectosemana4\modelo\Sucursal.class
